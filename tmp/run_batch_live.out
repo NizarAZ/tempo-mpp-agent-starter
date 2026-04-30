@@ -1,0 +1,157 @@
+{
+  "mode": "spaced",
+  "mpp_repeats": 3,
+  "include_payment": true,
+  "delay_min_seconds": 900,
+  "delay_max_seconds": 2700,
+  "average_delay_seconds": 1800.0,
+  "results": [
+    {
+      "name": "manual_batch_payment_main_to_0x692b9e1697c77c968037f5224a26be447e1aaa2f_1776701605",
+      "type": "payment",
+      "tx_hash": "0xd149ab8a8981f6360a8b38655ead471d631d33fce0449fe5c4712b4af317c178",
+      "amount": "0.02"
+    },
+    {
+      "type": "delay",
+      "seconds": 1363,
+      "between": [
+        "manual_batch_payment_main_to_0x692b9e1697c77c968037f5224a26be447e1aaa2f_1776701605",
+        "manual_batch_mpp_main_brave_search_1_1776701605"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_brave_search_1_1776701605",
+      "type": "mpp_error",
+      "error": "error: MPP challenge amount 0.035 USDC.e exceeds TEMPO_MPP_MAX_CHARGE=0.01\nAssertion failed: !(handle->flags & UV_HANDLE_CLOSING), file src\\win\\async.c, line 76"
+    },
+    {
+      "type": "delay",
+      "seconds": 1971,
+      "between": [
+        "manual_batch_mpp_main_brave_search_1_1776701605",
+        "manual_batch_mpp_main_parallel_search_1_1776701605"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_parallel_search_1_1776701605",
+      "type": "mpp",
+      "tx_hash": "0x797007993ee3ff252b73a6f30d8263a25c355e1c79a3e363ac27853ba1b512cc",
+      "amount": "0.01",
+      "service": "parallel_search",
+      "category": "research",
+      "summary": "{\"search_id\":\"search_72bd86bd9fb7424b8b158a0767716c8e\",\"results\":[{\"url\":\"https://stripe.com/blog/machine-payments-protocol\",\"title\":\"Introducing the Machine Payments Protocol\",\"publish_date\":\"2026-03-18\",\"excerpts\":[\"1. Blog\\n2. Product\\n\\n[Stripe on X](https://x.com/stripe)\\n\\n# Introducing the Machine Payments Protocol\\n\\nMarch 18, 2026\\n\\n[](https://www.linkedin.com/in/jeffwweinstein/) [Jeff Weinstein](https://www.linkedin.com/in/jeffwweinstein/) Product Lead, Agentic Commerce [](https://www.linkedin.com/in/steve-kaliski-079a7710/) [Steve Kaliski](https://www.linkedin.com/in/steve-kaliski-"
+    },
+    {
+      "type": "delay",
+      "seconds": 1282,
+      "between": [
+        "manual_batch_mpp_main_parallel_search_1_1776701605",
+        "manual_batch_mpp_main_codex_wallet_stats_1_1776701605"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_codex_wallet_stats_1_1776701605",
+      "type": "mpp",
+      "tx_hash": "0x5c614015e79223c1f964e4e1801ce85c685f02dc02c5195af506a561e330bd12",
+      "amount": "0.001",
+      "service": "codex_wallet_stats",
+      "category": "research",
+      "summary": "{\"data\":{\"detailedWalletStats\":{\"walletAddress\":\"0x370bb4b5cc3b2f75aa97636ce9db9325b7177564\",\"lastTransactionAt\":0,\"statsDay30\":{\"statsUsd\":{\"realizedProfitUsd\":\"0\",\"realizedProfitPercentage\":0,\"volumeUsd\":\"0\"},\"statsNonCurrency\":{\"swaps\":0,\"wins\":0,\"losses\":0,\"uniqueTokens\":0}},\"statsDay1\":{\"statsUsd\":{\"realizedProfitUsd\":\"0\",\"volumeUsd\":\"0\"},\"statsNonCurrency\":{\"swaps\":0}},\"networkBreakdown\":[]}}}"
+    },
+    {
+      "type": "delay",
+      "seconds": 1833,
+      "between": [
+        "manual_batch_mpp_main_codex_wallet_stats_1_1776701605",
+        "manual_batch_mpp_main_brave_search_2_1776701605"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_brave_search_2_1776701605",
+      "type": "mpp_error",
+      "error": "error: MPP challenge amount 0.035 USDC.e exceeds TEMPO_MPP_MAX_CHARGE=0.01\nAssertion failed: !(handle->flags & UV_HANDLE_CLOSING), file src\\win\\async.c, line 76"
+    },
+    {
+      "type": "delay",
+      "seconds": 2539,
+      "between": [
+        "manual_batch_mpp_main_brave_search_2_1776701605",
+        "manual_batch_mpp_main_parallel_search_2_1776701605"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_parallel_search_2_1776701605",
+      "type": "mpp",
+      "tx_hash": "0x843e0eee851e15c40bea31943b7b95a12259df5041462437054dd81b00f66e70",
+      "amount": "0.01",
+      "service": "parallel_search",
+      "category": "research",
+      "summary": "{\"search_id\":\"search_6597ae29961a45f2bc0feb6bd8c15e5f\",\"results\":[{\"url\":\"https://tempo.xyz/blog/tip20/\",\"title\":\"TIP-20: a token standard for payments - Tempo\",\"publish_date\":\"2026-01-06\",\"excerpts\":[\"# TIP-20: a token standard for payments\\n\\nDate:\\n\\nJan 6, 2026\\n\\nAuthor:\\n\\ntempo team\\n\\nReading Time:\\n\\n8 min\\n\\n_TIP-20 is Tempo's native token standard, designed for stablecoins and payment use cases. It extends ERC-20 with transfer memos, compliance controls, and reward distribution. Work with our infrastructure partners who are rolling out TIP-20 support, including [AllUnity](https://al"
+    },
+    {
+      "type": "delay",
+      "seconds": 1391,
+      "between": [
+        "manual_batch_mpp_main_parallel_search_2_1776701605",
+        "manual_batch_mpp_main_codex_wallet_stats_2_1776701605"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_codex_wallet_stats_2_1776701605",
+      "type": "mpp",
+      "tx_hash": "0xe246e793dff51b71ed77e2e4b75fb24285a25e75916554795f3b680c002c4d69",
+      "amount": "0.001",
+      "service": "codex_wallet_stats",
+      "category": "research",
+      "summary": "{\"data\":{\"detailedWalletStats\":{\"walletAddress\":\"0x370bb4b5cc3b2f75aa97636ce9db9325b7177564\",\"lastTransactionAt\":0,\"statsDay30\":{\"statsUsd\":{\"realizedProfitUsd\":\"0\",\"realizedProfitPercentage\":0,\"volumeUsd\":\"0\"},\"statsNonCurrency\":{\"swaps\":0,\"wins\":0,\"losses\":0,\"uniqueTokens\":0}},\"statsDay1\":{\"statsUsd\":{\"realizedProfitUsd\":\"0\",\"volumeUsd\":\"0\"},\"statsNonCurrency\":{\"swaps\":0}},\"networkBreakdown\":[]}}}"
+    },
+    {
+      "type": "delay",
+      "seconds": 1007,
+      "between": [
+        "manual_batch_mpp_main_codex_wallet_stats_2_1776701605",
+        "manual_batch_mpp_main_brave_search_3_1776701605"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_brave_search_3_1776701605",
+      "type": "mpp_error",
+      "error": "error: MPP challenge amount 0.035 USDC.e exceeds TEMPO_MPP_MAX_CHARGE=0.01\nAssertion failed: !(handle->flags & UV_HANDLE_CLOSING), file src\\win\\async.c, line 76"
+    },
+    {
+      "type": "delay",
+      "seconds": 940,
+      "between": [
+        "manual_batch_mpp_main_brave_search_3_1776701605",
+        "manual_batch_mpp_main_parallel_search_3_1776701605"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_parallel_search_3_1776701605",
+      "type": "mpp",
+      "tx_hash": "0x5fc61466206d09e7af68e7d11d42e595db4ebb1925e546218575d85a5e20dfa2",
+      "amount": "0.01",
+      "service": "parallel_search",
+      "category": "research",
+      "summary": "{\"search_id\":\"search_f53668af75324326b0400cf0385896f6\",\"results\":[{\"url\":\"https://tempo.xyz/\",\"title\":\"Tempo: the blockchain for payments at scale\",\"excerpts\":[\"# The blockchain for payments at scale\\n\\nTempo is a purpose-built, Layer 1 blockchain for payments, developed in partnership with leading fintechs and Fortune 500s. Tempo enables high-throughput, low-cost global transactions for any use case.\\n\\n[Integrate testnet](https://docs.tempo.xyz) Read announcement\\n\\n// Incubated by Stripe & Paradigm\"]},{\"url\":\"https://jrodthoughts.medium.com/the-architecture-of-autonomous-wealth-inside-tempo"
+    },
+    {
+      "type": "delay",
+      "seconds": 1171,
+      "between": [
+        "manual_batch_mpp_main_parallel_search_3_1776701605",
+        "manual_batch_mpp_main_codex_wallet_stats_3_1776701605"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_codex_wallet_stats_3_1776701605",
+      "type": "mpp",
+      "tx_hash": "0x8825186fd76b37a3ad36a541da3aeb00318671ce440857eee3f619449d470d41",
+      "amount": "0.001",
+      "service": "codex_wallet_stats",
+      "category": "research",
+      "summary": "{\"data\":{\"detailedWalletStats\":{\"walletAddress\":\"0x370bb4b5cc3b2f75aa97636ce9db9325b7177564\",\"lastTransactionAt\":0,\"statsDay30\":{\"statsUsd\":{\"realizedProfitUsd\":\"0\",\"realizedProfitPercentage\":0,\"volumeUsd\":\"0\"},\"statsNonCurrency\":{\"swaps\":0,\"wins\":0,\"losses\":0,\"uniqueTokens\":0}},\"statsDay1\":{\"statsUsd\":{\"realizedProfitUsd\":\"0\",\"volumeUsd\":\"0\"},\"statsNonCurrency\":{\"swaps\":0}},\"networkBreakdown\":[]}}}"
+    }
+  ]
+}

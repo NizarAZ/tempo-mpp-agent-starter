@@ -1,0 +1,169 @@
+{
+  "mode": "spaced",
+  "mpp_repeats": 3,
+  "include_payment": true,
+  "delay_min_seconds": 900,
+  "delay_max_seconds": 2700,
+  "average_delay_seconds": 1800.0,
+  "results": [
+    {
+      "name": "manual_batch_payment_main_to_0x692b9e1697c77c968037f5224a26be447e1aaa2f_1776777107",
+      "type": "payment",
+      "tx_hash": "0x3555ea1524d6cf319ae4f5ada618998fc57433bc9fc1ec361c33108b6a6863c8",
+      "amount": "0.03"
+    },
+    {
+      "type": "delay",
+      "seconds": 913,
+      "between": [
+        "manual_batch_payment_main_to_0x692b9e1697c77c968037f5224a26be447e1aaa2f_1776777107",
+        "manual_batch_mpp_main_brave_search_1_1776777107"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_brave_search_1_1776777107",
+      "type": "mpp",
+      "tx_hash": "0x6024d8e33cd61236087c23e49dab34aa384ac30b80ee6c97fdb2cb527961f54e",
+      "amount": "0.035",
+      "service": "brave_search",
+      "category": "research",
+      "summary": "{\"success\":true,\"data\":{\"type\":\"search\",\"query\":{\"original\":\"MPP machine payments protocol AI agents\",\"show_strict_warning\":false,\"is_navigational\":false,\"is_news_breaking\":false,\"spellcheck_off\":false,\"country\":\"us\",\"bad_results\":false,\"should_fallback\":false,\"postal_code\":\"\",\"city\":\"\",\"header_country\":\"\",\"more_results_available\":true,\"state\":\"\"},\"discussions\":{\"type\":\"search\",\"results\":[{\"title\":\"Machine Payments Protocol (MPP)\",\"url\":\"https://news.ycombinator.com/item?id=47426936\",\"is_source_local\":false,\"is_source_both\":false,\"description\":\"MCP was just a glorified way of tool calling but "
+    },
+    {
+      "type": "delay",
+      "seconds": 1095,
+      "between": [
+        "manual_batch_mpp_main_brave_search_1_1776777107",
+        "manual_batch_mpp_main_parallel_search_1_1776777107"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_parallel_search_1_1776777107",
+      "type": "mpp",
+      "tx_hash": "0x40fdf9cdfd93319b762191e87cec03e08abd168ac0f9a0d6f00df4c28a547d3c",
+      "amount": "0.01",
+      "service": "parallel_search",
+      "category": "research",
+      "summary": "{\"search_id\":\"search_44fd622677894a78b3e1a9b247fe628a\",\"results\":[{\"url\":\"https://investor.visa.com/news/news-details/2026/Visa-Launches-Validator-Node-on-Tempo-Blockchain/default.aspx\",\"title\":\"\\n\\tVisa - Visa Launches Validator Node on Tempo Blockchain\\n\",\"excerpts\":[\"[Investor Relations](https://investor.visa.com/investor-relations/default.aspx) > [News](https://investor.visa.com/news/default.aspx) > News Details\\n\\n* [News](https://investor.visa.com/news/default.aspx)\\n* [Stock Information](https://investor.visa.com/stock-information/quote-chart/default.aspx)\\n  \\n    + [Dividends](https:/"
+    },
+    {
+      "type": "delay",
+      "seconds": 2164,
+      "between": [
+        "manual_batch_mpp_main_parallel_search_1_1776777107",
+        "manual_batch_mpp_main_codex_wallet_stats_1_1776777107"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_codex_wallet_stats_1_1776777107",
+      "type": "mpp",
+      "tx_hash": "0x8665688c7cf59106c1940836da87999ba45c9d75f19f6bad708040ec16864fc0",
+      "amount": "0.001",
+      "service": "codex_wallet_stats",
+      "category": "research",
+      "summary": "{\"data\":{\"detailedWalletStats\":{\"walletAddress\":\"0x370bb4b5cc3b2f75aa97636ce9db9325b7177564\",\"lastTransactionAt\":0,\"statsDay30\":{\"statsUsd\":{\"realizedProfitUsd\":\"0\",\"realizedProfitPercentage\":0,\"volumeUsd\":\"0\"},\"statsNonCurrency\":{\"swaps\":0,\"wins\":0,\"losses\":0,\"uniqueTokens\":0}},\"statsDay1\":{\"statsUsd\":{\"realizedProfitUsd\":\"0\",\"volumeUsd\":\"0\"},\"statsNonCurrency\":{\"swaps\":0}},\"networkBreakdown\":[]}}}"
+    },
+    {
+      "type": "delay",
+      "seconds": 935,
+      "between": [
+        "manual_batch_mpp_main_codex_wallet_stats_1_1776777107",
+        "manual_batch_mpp_main_brave_search_2_1776777107"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_brave_search_2_1776777107",
+      "type": "mpp",
+      "tx_hash": "0x7e3daab90e5de2f7af3eb82db99a48cf9b09a3a92974b97686448eb933c5ebe9",
+      "amount": "0.035",
+      "service": "brave_search",
+      "category": "research",
+      "summary": "{\"success\":true,\"data\":{\"type\":\"search\",\"query\":{\"original\":\"TIP-20 token standard Tempo network\",\"show_strict_warning\":false,\"is_navigational\":false,\"is_news_breaking\":false,\"spellcheck_off\":false,\"country\":\"us\",\"bad_results\":false,\"should_fallback\":false,\"postal_code\":\"\",\"city\":\"\",\"header_country\":\"\",\"more_results_available\":true,\"state\":\"\"},\"mixed\":{\"type\":\"mixed\",\"main\":[{\"type\":\"web\",\"index\":0,\"all\":false},{\"type\":\"web\",\"index\":1,\"all\":false},{\"type\":\"web\",\"index\":2,\"all\":false},{\"type\":\"web\",\"index\":3,\"all\":false},{\"type\":\"web\",\"index\":4,\"all\":false},{\"type\":\"web\",\"index\":5,\"all\":false},"
+    },
+    {
+      "type": "delay",
+      "seconds": 1818,
+      "between": [
+        "manual_batch_mpp_main_brave_search_2_1776777107",
+        "manual_batch_mpp_main_parallel_search_2_1776777107"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_parallel_search_2_1776777107",
+      "type": "mpp",
+      "tx_hash": "0x7d7ea7330575c41d03b2c648ee7c4dc0c5d7b32b041427fa895ec23fd22e7bfd",
+      "amount": "0.01",
+      "service": "parallel_search",
+      "category": "research",
+      "summary": "{\"search_id\":\"search_798e3456f2ca481eb4f8b9d133203e65\",\"results\":[{\"url\":\"https://docs.tempo.xyz/learn/use-cases/agentic-commerce\",\"title\":\"Power AI agents with programmable money - Tempo\",\"publish_date\":\"2026-02-09\",\"excerpts\":[\"Home Partners [Blog](https://tempo.xyz/blog)\\n\\nStablecoins\\n\\nOverview Remittances Global Payouts Embedded Finance Tokenized Deposits Microtransactions Agentic Commerce\\n\\nTempo\\n\\nOverview Native Stablecoins Modern Transactions Performance Onchain FX Privacy\\n\\n[](https://github.com/tempoxyz) [](https://twitter.com/tempo)\\n\\nSearch...\\n\\nCtrl\\n\\nK\\n\\n* Learn\\n* Docs"
+    },
+    {
+      "type": "delay",
+      "seconds": 1635,
+      "between": [
+        "manual_batch_mpp_main_parallel_search_2_1776777107",
+        "manual_batch_mpp_main_codex_wallet_stats_2_1776777107"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_codex_wallet_stats_2_1776777107",
+      "type": "mpp",
+      "tx_hash": "0xaad2b82ceb3982fce1520191eb5cb769a0cc235b1708f87e2117891ef2e1e4a6",
+      "amount": "0.001",
+      "service": "codex_wallet_stats",
+      "category": "research",
+      "summary": "{\"data\":{\"detailedWalletStats\":{\"walletAddress\":\"0x370bb4b5cc3b2f75aa97636ce9db9325b7177564\",\"lastTransactionAt\":0,\"statsDay30\":{\"statsUsd\":{\"realizedProfitUsd\":\"0\",\"realizedProfitPercentage\":0,\"volumeUsd\":\"0\"},\"statsNonCurrency\":{\"swaps\":0,\"wins\":0,\"losses\":0,\"uniqueTokens\":0}},\"statsDay1\":{\"statsUsd\":{\"realizedProfitUsd\":\"0\",\"volumeUsd\":\"0\"},\"statsNonCurrency\":{\"swaps\":0}},\"networkBreakdown\":[]}}}"
+    },
+    {
+      "type": "delay",
+      "seconds": 968,
+      "between": [
+        "manual_batch_mpp_main_codex_wallet_stats_2_1776777107",
+        "manual_batch_mpp_main_brave_search_3_1776777107"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_brave_search_3_1776777107",
+      "type": "mpp",
+      "tx_hash": "0x07e15498f9a1218b6b66de1633d44b7dcd8d025e65832c1bf5d856d56bf05f42",
+      "amount": "0.035",
+      "service": "brave_search",
+      "category": "research",
+      "summary": "{\"success\":true,\"data\":{\"type\":\"search\",\"query\":{\"original\":\"stablecoin issuance Tempo TIP20 factory\",\"show_strict_warning\":false,\"is_navigational\":false,\"is_news_breaking\":false,\"spellcheck_off\":false,\"country\":\"us\",\"bad_results\":false,\"should_fallback\":false,\"postal_code\":\"\",\"city\":\"\",\"header_country\":\"\",\"more_results_available\":true,\"state\":\"\"},\"mixed\":{\"type\":\"mixed\",\"main\":[{\"type\":\"web\",\"index\":0,\"all\":false},{\"type\":\"web\",\"index\":1,\"all\":false},{\"type\":\"videos\",\"all\":true},{\"type\":\"web\",\"index\":2,\"all\":false},{\"type\":\"web\",\"index\":3,\"all\":false},{\"type\":\"web\",\"index\":4,\"all\":false},{\"ty"
+    },
+    {
+      "type": "delay",
+      "seconds": 1130,
+      "between": [
+        "manual_batch_mpp_main_brave_search_3_1776777107",
+        "manual_batch_mpp_main_parallel_search_3_1776777107"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_parallel_search_3_1776777107",
+      "type": "mpp",
+      "tx_hash": "0x31ac43bf33c13cac6a56b35c16867ba20eea376a2e666523cebb7aeb3500c66b",
+      "amount": "0.01",
+      "service": "parallel_search",
+      "category": "research",
+      "summary": "{\"search_id\":\"search_67a37a4c72ea47a494fa32477693d094\",\"results\":[{\"url\":\"https://blog.uniswap.org/uniswap-is-live-on-tempo\",\"title\":\"Uniswap is Live on Tempo\",\"publish_date\":\"2026-04-08\",\"excerpts\":[\"Blog\\n\\nTopics\\n\\nSearch blog\\n\\n/\\n\\n[Launch App](https://app.uniswap.org/)\\n\\nSearch blog\\n\\n/\\n\\n[Launch App](https://app.uniswap.org/)\\n\\nAll Stories \\\\\\n\\nMarch 18, 2026\\n\\n# Uniswap is Live on Tempo\\n\\n\\\\\\n\\nUniswap v2, v3, and v4 are live on Tempo, a payments-first chain incubated by Stripe and Paradigm, with Visa, Mastercard, Deutsche Bank, and Shopify among its design partners. The Unisw"
+    },
+    {
+      "type": "delay",
+      "seconds": 2666,
+      "between": [
+        "manual_batch_mpp_main_parallel_search_3_1776777107",
+        "manual_batch_mpp_main_codex_wallet_stats_3_1776777107"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_codex_wallet_stats_3_1776777107",
+      "type": "mpp",
+      "tx_hash": "0xaf18dafc3e72aa6b169f474737b172cee35644d76c94085465311c09ff3ddf80",
+      "amount": "0.001",
+      "service": "codex_wallet_stats",
+      "category": "research",
+      "summary": "{\"data\":{\"detailedWalletStats\":{\"walletAddress\":\"0x370bb4b5cc3b2f75aa97636ce9db9325b7177564\",\"lastTransactionAt\":0,\"statsDay30\":{\"statsUsd\":{\"realizedProfitUsd\":\"0\",\"realizedProfitPercentage\":0,\"volumeUsd\":\"0\"},\"statsNonCurrency\":{\"swaps\":0,\"wins\":0,\"losses\":0,\"uniqueTokens\":0}},\"statsDay1\":{\"statsUsd\":{\"realizedProfitUsd\":\"0\",\"volumeUsd\":\"0\"},\"statsNonCurrency\":{\"swaps\":0}},\"networkBreakdown\":[]}}}"
+    }
+  ]
+}

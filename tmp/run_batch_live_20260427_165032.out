@@ -1,0 +1,169 @@
+{
+  "mode": "spaced",
+  "mpp_repeats": 3,
+  "include_payment": true,
+  "delay_min_seconds": 900,
+  "delay_max_seconds": 2700,
+  "average_delay_seconds": 1800.0,
+  "results": [
+    {
+      "name": "manual_batch_payment_main_to_0x692b9e1697c77c968037f5224a26be447e1aaa2f_1777305033",
+      "type": "payment",
+      "tx_hash": "0x23e3fb5817819fbfcf9dfc67e4953e624b9c96d4189ea0cbae5be3c608eb19cc",
+      "amount": "0.02"
+    },
+    {
+      "type": "delay",
+      "seconds": 2178,
+      "between": [
+        "manual_batch_payment_main_to_0x692b9e1697c77c968037f5224a26be447e1aaa2f_1777305033",
+        "manual_batch_mpp_main_brave_search_1_1777305033"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_brave_search_1_1777305033",
+      "type": "mpp",
+      "tx_hash": "0x683b097d7ab0712edb22af8eeddf1852adac5fcf0955a50e0d41e5df9a305977",
+      "amount": "0.035",
+      "service": "brave_search",
+      "category": "research",
+      "summary": "{\"success\":true,\"data\":{\"type\":\"search\",\"query\":{\"original\":\"Tempo blockchain stablecoin mainnet launch 2026\",\"show_strict_warning\":false,\"is_navigational\":false,\"is_news_breaking\":false,\"spellcheck_off\":false,\"country\":\"us\",\"bad_results\":false,\"should_fallback\":false,\"postal_code\":\"\",\"city\":\"\",\"header_country\":\"\",\"more_results_available\":true,\"state\":\"\"},\"discussions\":{\"type\":\"search\",\"results\":[{\"title\":\"Tempo launches mainnet with focus on stablecoin payments and AI-driven commerce\",\"url\":\"https://www.reddit.com/r/CryptoMarkets/comments/1rxaywv/tempo_launches_mainnet_with_focus_on_stablecoi"
+    },
+    {
+      "type": "delay",
+      "seconds": 2192,
+      "between": [
+        "manual_batch_mpp_main_brave_search_1_1777305033",
+        "manual_batch_mpp_main_parallel_search_1_1777305033"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_parallel_search_1_1777305033",
+      "type": "mpp",
+      "tx_hash": "0xef103dd0db65f8945675baadda6294d09b4025211f0b6c94d22174c3f73179b8",
+      "amount": "0.01",
+      "service": "parallel_search",
+      "category": "research",
+      "summary": "{\"search_id\":\"search_1139fd0499af44b7bed6cea55e6c5725\",\"results\":[{\"url\":\"https://docs.tempo.xyz/protocol/tip20/overview\",\"title\":\"TIP-20 token standard - Tempo\",\"publish_date\":\"2026-04-21\",\"excerpts\":[\"Home Using Tempo with AI\\n\\nBuild on Tempo\\n\\nGetting Funds on Tempo\\n\\nCreate & Use Accounts\\n\\nMake Payments\\n\\nConnect to Zones\\n\\nIssue Stablecoins\\n\\nExchange Stablecoins\\n\\nMake Agentic Payments\\n\\nTempo Protocol Specs\\n\\nOverview\\n\\nTIP-20 Tokens\\n\\nOverview Specification Virtual addresses [Reference Implementation](https://github.com/tempoxyz/tempo/blob/main/tips/ref-impls/src/TIP20.sol"
+    },
+    {
+      "type": "delay",
+      "seconds": 2397,
+      "between": [
+        "manual_batch_mpp_main_parallel_search_1_1777305033",
+        "manual_batch_mpp_main_codex_wallet_stats_1_1777305033"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_codex_wallet_stats_1_1777305033",
+      "type": "mpp",
+      "tx_hash": "0xf252312065c8a16440770705fdfc696fa200ef77273234b7fae36510ac84323d",
+      "amount": "0.001",
+      "service": "codex_wallet_stats",
+      "category": "research",
+      "summary": "{\"data\":{\"detailedWalletStats\":{\"walletAddress\":\"0x370bb4b5cc3b2f75aa97636ce9db9325b7177564\",\"lastTransactionAt\":0,\"statsDay30\":{\"statsUsd\":{\"realizedProfitUsd\":\"0\",\"realizedProfitPercentage\":0,\"volumeUsd\":\"0\"},\"statsNonCurrency\":{\"swaps\":0,\"wins\":0,\"losses\":0,\"uniqueTokens\":0}},\"statsDay1\":{\"statsUsd\":{\"realizedProfitUsd\":\"0\",\"volumeUsd\":\"0\"},\"statsNonCurrency\":{\"swaps\":0}},\"networkBreakdown\":[]}}}"
+    },
+    {
+      "type": "delay",
+      "seconds": 2173,
+      "between": [
+        "manual_batch_mpp_main_codex_wallet_stats_1_1777305033",
+        "manual_batch_mpp_main_brave_search_2_1777305033"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_brave_search_2_1777305033",
+      "type": "mpp",
+      "tx_hash": "0xa469d139abf727235f28f7c3858d12f557c40eca9ff324c6885795cedbf0b274",
+      "amount": "0.035",
+      "service": "brave_search",
+      "category": "research",
+      "summary": "{\"success\":true,\"data\":{\"type\":\"search\",\"query\":{\"original\":\"stablecoin issuance Tempo TIP20 factory\",\"show_strict_warning\":false,\"is_navigational\":false,\"is_news_breaking\":false,\"spellcheck_off\":false,\"country\":\"us\",\"bad_results\":false,\"should_fallback\":false,\"postal_code\":\"\",\"city\":\"\",\"header_country\":\"\",\"more_results_available\":true,\"state\":\"\"},\"mixed\":{\"type\":\"mixed\",\"main\":[{\"type\":\"web\",\"index\":0,\"all\":false},{\"type\":\"web\",\"index\":1,\"all\":false},{\"type\":\"videos\",\"all\":true},{\"type\":\"web\",\"index\":2,\"all\":false},{\"type\":\"web\",\"index\":3,\"all\":false},{\"type\":\"web\",\"index\":4,\"all\":false},{\"ty"
+    },
+    {
+      "type": "delay",
+      "seconds": 2311,
+      "between": [
+        "manual_batch_mpp_main_brave_search_2_1777305033",
+        "manual_batch_mpp_main_parallel_search_2_1777305033"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_parallel_search_2_1777305033",
+      "type": "mpp",
+      "tx_hash": "0x2bffde37eb5d71c1b0be2e89b39b4a451885ce80f642e11f955f9c857c9d84a5",
+      "amount": "0.01",
+      "service": "parallel_search",
+      "category": "research",
+      "summary": "{\"search_id\":\"search_5135fd986a9c4f518669408f7c48f31b\",\"results\":[{\"url\":\"https://tempo.xyz/\",\"title\":\"Tempo: the blockchain for payments at scale\",\"excerpts\":[\"* Solutions\\n* Developers\\n* Ecosystem\\n* Resources\\n\\nContact us\\n\\nMenu\\n\\n* Solutions\\n  \\n    + Cross-Border Payments\\n    + Institutional Money Movement\\n    + Embedded Finance\\n    + Agentic Payments\\n* Developers\\n  \\n    + [Docs](https://docs.tempo.xyz/)\\n    + [Explorer](https://explore.tempo.xyz/)\\n    + [Wallet](https://wallet.tempo.xyz/welcome)\\n    + [Status](https://status.tempo.xyz/)\\n    + [Github](https://github.com/te"
+    },
+    {
+      "type": "delay",
+      "seconds": 1730,
+      "between": [
+        "manual_batch_mpp_main_parallel_search_2_1777305033",
+        "manual_batch_mpp_main_codex_wallet_stats_2_1777305033"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_codex_wallet_stats_2_1777305033",
+      "type": "mpp",
+      "tx_hash": "0xfa197eff1ae97497a40607f6c7f3843afb835a01c54388ce4846980fb9313a78",
+      "amount": "0.001",
+      "service": "codex_wallet_stats",
+      "category": "research",
+      "summary": "{\"data\":{\"detailedWalletStats\":{\"walletAddress\":\"0x370bb4b5cc3b2f75aa97636ce9db9325b7177564\",\"lastTransactionAt\":0,\"statsDay30\":{\"statsUsd\":{\"realizedProfitUsd\":\"0\",\"realizedProfitPercentage\":0,\"volumeUsd\":\"0\"},\"statsNonCurrency\":{\"swaps\":0,\"wins\":0,\"losses\":0,\"uniqueTokens\":0}},\"statsDay1\":{\"statsUsd\":{\"realizedProfitUsd\":\"0\",\"volumeUsd\":\"0\"},\"statsNonCurrency\":{\"swaps\":0}},\"networkBreakdown\":[]}}}"
+    },
+    {
+      "type": "delay",
+      "seconds": 1506,
+      "between": [
+        "manual_batch_mpp_main_codex_wallet_stats_2_1777305033",
+        "manual_batch_mpp_main_brave_search_3_1777305033"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_brave_search_3_1777305033",
+      "type": "mpp",
+      "tx_hash": "0xd4b16f2cebfc8c5f52886c7143e2b386c8bfe1bf03c807d7c22def4983ff0f53",
+      "amount": "0.035",
+      "service": "brave_search",
+      "category": "research",
+      "summary": "{\"success\":true,\"data\":{\"type\":\"search\",\"query\":{\"original\":\"Tempo DEX stablecoin swap liquidity pools\",\"show_strict_warning\":false,\"is_navigational\":false,\"is_news_breaking\":false,\"spellcheck_off\":false,\"country\":\"us\",\"bad_results\":false,\"should_fallback\":false,\"postal_code\":\"\",\"city\":\"\",\"header_country\":\"\",\"more_results_available\":true,\"state\":\"\"},\"discussions\":{\"type\":\"search\",\"results\":[{\"title\":\"Liquidity pools and impermanent loss for dummies\",\"url\":\"https://www.reddit.com/r/CryptoCurrency/comments/167yiti/liquidity_pools_and_impermanent_loss_for_dummies/\",\"is_source_local\":false,\"is_sou"
+    },
+    {
+      "type": "delay",
+      "seconds": 1628,
+      "between": [
+        "manual_batch_mpp_main_brave_search_3_1777305033",
+        "manual_batch_mpp_main_parallel_search_3_1777305033"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_parallel_search_3_1777305033",
+      "type": "mpp",
+      "tx_hash": "0x6d8ca6dd204942b976d3fe69893cc2ef4faa680ebf945c7b77ef7173b710493c",
+      "amount": "0.01",
+      "service": "parallel_search",
+      "category": "research",
+      "summary": "{\"search_id\":\"search_d8fa8746745746c8b2554005a8175de9\",\"results\":[{\"url\":\"https://blog.uniswap.org/uniswap-is-live-on-tempo\",\"title\":\"Uniswap is Live on Tempo\",\"publish_date\":\"2026-04-08\",\"excerpts\":[\"Blog\\n\\nTopics\\n\\nSearch blog\\n\\n/\\n\\n[Launch App](https://app.uniswap.org/)\\n\\nSearch blog\\n\\n/\\n\\n[Launch App](https://app.uniswap.org/)\\n\\nAll Stories \\\\\\n\\nMarch 18, 2026\\n\\n# Uniswap is Live on Tempo\\n\\n\\\\\\n\\nUniswap v2, v3, and v4 are live on Tempo, a payments-first chain incubated by Stripe and Paradigm, with Visa, Mastercard, Deutsche Bank, and Shopify among its design partners. The Unisw"
+    },
+    {
+      "type": "delay",
+      "seconds": 1792,
+      "between": [
+        "manual_batch_mpp_main_parallel_search_3_1777305033",
+        "manual_batch_mpp_main_codex_wallet_stats_3_1777305033"
+      ]
+    },
+    {
+      "name": "manual_batch_mpp_main_codex_wallet_stats_3_1777305033",
+      "type": "mpp",
+      "tx_hash": "0x484e9a272f730dd279f039dd8ee658866961c360c99355c658a7af8760e6fd63",
+      "amount": "0.001",
+      "service": "codex_wallet_stats",
+      "category": "research",
+      "summary": "{\"data\":{\"detailedWalletStats\":{\"walletAddress\":\"0x370bb4b5cc3b2f75aa97636ce9db9325b7177564\",\"lastTransactionAt\":0,\"statsDay30\":{\"statsUsd\":{\"realizedProfitUsd\":\"0\",\"realizedProfitPercentage\":0,\"volumeUsd\":\"0\"},\"statsNonCurrency\":{\"swaps\":0,\"wins\":0,\"losses\":0,\"uniqueTokens\":0}},\"statsDay1\":{\"statsUsd\":{\"realizedProfitUsd\":\"0\",\"volumeUsd\":\"0\"},\"statsNonCurrency\":{\"swaps\":0}},\"networkBreakdown\":[]}}}"
+    }
+  ]
+}

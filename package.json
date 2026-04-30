@@ -1,0 +1,36 @@
+{
+  "name": "tempo-mpp-agent-starter",
+  "version": "0.1.0",
+  "description": "Mainnet-first Tempo MPP automation starter with workflow orchestration, spend caps, and provider safety controls.",
+  "scripts": {
+    "agent:status": "python scripts/tempo_agent.py status",
+    "agent:run-once": "python scripts/tempo_agent.py run-once",
+    "agent:run-loop": "python scripts/tempo_agent.py run-loop",
+    "agent:stop": "python scripts/tempo_agent.py stop",
+    "daily:services": "powershell -ExecutionPolicy Bypass -File scripts/run_tempo_daily_services.ps1",
+    "mpp:quote": "node scripts/tempo_mpp.mjs quote",
+    "providers:prepare": "powershell -ExecutionPolicy Bypass -File scripts/prepare_remaining_mpp_providers.ps1",
+    "test": "echo \"No automated tests configured yet.\""
+  },
+  "keywords": [
+    "tempo",
+    "mpp",
+    "mainnet",
+    "automation",
+    "agent",
+    "payments"
+  ],
+  "author": "",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/efidal/tempo-mpp-agent-starter.git"
+  },
+  "homepage": "https://github.com/efidal/tempo-mpp-agent-starter",
+  "bugs": {
+    "url": "https://github.com/efidal/tempo-mpp-agent-starter/issues"
+  },
+  "dependencies": {
+    "viem": "^2.47.1"
+  }
+}
